@@ -25,3 +25,13 @@
     border-radius: 10px;
      box-shadow: 5px 5px  lavender;
 }
+
+
+/* read more biography toggle*/
+.hidden{
+    display: none;
+}
+
+.show{
+    display: block;
+}

@@ -58,7 +58,8 @@
                     <input type="checkbox" >Remember me</label>
                 <a href="#">Forgot Password?</a>
                 </div>
-                <button>logIn</button> 
+                <input type="submit" value="login">
+
                 <label>or <a href="sighnUp.html">SignUp</a></label>
             </form>
             </div>
@@ -74,6 +75,8 @@
     <i class="fa-brands fa-facebook"><h5 >FaceBook</h5></i>
     <i class="fa-brands fa-youtube"><h5 >youtube</h5></i>
     <i class="fa-brands fa-telegram"><h5 >Telegram</h5></i>
+    <i class="fa-brands fa-whatsapp"><h5>WatsApp</h5></i>
+    <i class="fa-solid fa-envelope"><h5>Email</h5></i>
 </ul>
     </div>
 <div>
@@ -86,8 +89,88 @@
 <div class="footerDrop">
 @2026 port.DR.Mustafa Zalmi
 </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <p data-i18n="hi">Hi</p>
+
+<h1 data-i18n="why">Why</h1>
+
+<button id="langBtn">KU</button>
+
+<script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
+
+<script>
+i18next.init({
+    lng: "en",
+    resources: {
+        en: {
+            translation: {
+                hi: "Hi",
+                why: "Why"
+            }
+        },
+        ku: {
+            translation: {
+                hi: "سڵاو",
+                why: "بۆچی"
+            }
+        }
+    }
+});
+
+const btn = document.querySelector("#langBtn");
+
+btn.addEventListener("click", () => {
+
+    const lang = i18next.language === "en" ? "ku" : "en";
+
+    i18next.changeLanguage(lang);
+
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+        el.textContent = i18next.t(el.dataset.i18n);
+    });
+
+    btn.textContent = lang === "en" ? "KU" : "EN";
+});
+</script> -->
+
+<!-- <p id="sucMusage" class="mesage">meseg seccesssssssss</p>
+
+<form id="conform">
+    <button type="submit">submit</button>
+</form>
+
+<script>
+const formm = document.querySelector("#conform");
+const msg = document.querySelector("#sucMusage");
+
+formm.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    msg.classList.toggle("show");
+});
+</script> -->
+
+
 </footer>
 
      <script src="../assets/javaScript/darkMode.js"></script>
+
+
+
+
+
+
 </body>
 </html>
