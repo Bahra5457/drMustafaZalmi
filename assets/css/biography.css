@@ -1,0 +1,27 @@
+.biograpgyStyle{
+    margin:5% 10%;
+
+  
+}
+.biograpgyStyle img {
+    
+    display: block;
+  margin: auto;
+}
+
+.biograpgyStyle h1{
+    text-align: left; 
+}
+
+.biograpgyStyle h2{
+    margin:5% 0%;
+}
+
+.biograpgyBox
+{
+    background: rgba(230, 230, 250, 0.411);
+    padding: 1%;
+    margin: 1%;
+    border-radius: 10px;
+     box-shadow: 5px 5px  lavender;
+}
