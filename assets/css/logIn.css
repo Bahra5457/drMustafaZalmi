@@ -28,7 +28,9 @@ section form input {
 .boxLoginPart2 {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     width: 80%;
+    direction: ltr;
 }
 
 .boxLoginPart2 label {

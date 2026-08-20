@@ -3,25 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="../assets/css/style.css"> 
-         <link rel="stylesheet" href="../assets/css/logIn.css">   
+    <link rel="stylesheet" href="../assets/css/style.css"> 
+    <link rel="stylesheet" href="../assets/css/logIn.css">   
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"> 
+    <script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
 
     <title>Document</title>
 </head>
 <body>
 
 <header class="main-header">
-       
-            <h2>Dr. Mstafa Zalmi</h2>
+
+    
+            <h2 data-i18n="name">Dr. Mstafa Zalmi</h2>
                <nav class="menu">
               <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="biograpgy.html">Biography</a></li>
-                <li><a href="books.html">Books</a> </li>
+                <li><a href="../index.html" data-i18n="home">Home</a></li>
+                <li><a href="biograpgy.html" data-i18n="biography">Biography</a></li>
+                <li><a href="books.html" data-i18n="books">Books</a> </li>
                 <!-- <li>Articles</li>
                 <li>Gallaery</li> -->
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" data-i18n="contact">Contact</a></li>
               
                 
               </ul>
@@ -29,16 +31,20 @@
               
              <div class="novigationRightSide">
                 <!-- darck mod -->
-                 <a href="logIn.html"><button>Login</button></a>
-                 <a href="sighnUp.html"><button>Signup</button></a>
+                 <a href="logIn.html"><button data-i18n="login">Login</button></a>
+                 <a href="sighnUp.html"><button data-i18n="signup">Signup</button></a>
+                 
+                 
+
 
                 <img class="imgg" src="../assets/img/dark_mode.png" id="dark">
-                <!-- <i class="fa-solid fa-moon" id="dark"></i> -->
-                <!-- <i class="fa-solid fa-circle-half-stroke" id="dark"></i> -->
-
-                <!-- <i class="fa-solid fa-sun" id="sun"></i> -->
-                <!-- <i class="fa-solid fa-circle-half-stroke"></i>
-                <i class="fa-solid fa-cloud-moon"></i> -->
+                
+<select id="langSelect">
+    <option value="en">English</option>
+    <option value="ku">کوردی</option>
+    <option value="ar">العربية</option>
+</select>
+              
               </div>
        
       
@@ -72,21 +78,21 @@
     <div>
   <h1>Follow on social media</h1>
 <ul>
-    <i class="fa-brands fa-facebook"><h5 >FaceBook</h5></i>
-    <i class="fa-brands fa-youtube"><h5 >youtube</h5></i>
-    <i class="fa-brands fa-telegram"><h5 >Telegram</h5></i>
-    <i class="fa-brands fa-whatsapp"><h5>WatsApp</h5></i>
-    <i class="fa-solid fa-envelope"><h5>Email</h5></i>
+    <i class="fa-brands fa-facebook"><h5 data-i18n="faceBook">FaceBook</h5></i>
+    <i class="fa-brands fa-youtube"><h5 data-i18n="youtube">youtube</h5></i>
+    <i class="fa-brands fa-telegram"><h5 data-i18n="telegram">Telegram</h5></i>
+    <i class="fa-brands fa-whatsapp"><h5 data-i18n="watsApp">WatsApp</h5></i>
+    <i class="fa-solid fa-envelope"><h5 data-i18n="email">Email</h5></i>
 </ul>
     </div>
 <div>
-    <h2>Contact info</h2>
-    <h3>Email:<a>info@MustafaZalmi.</a></h3>
-    <h3>Location:Erbil</h3>
+    <h2 data-i18n="contactInfo"></h2>
+    <h3 data-i18n="email">Email</h3><a>info@example.com</a>
+    <h3 data-i18n="location">Location:Erbil</h3>
 </div>
 </div>
 
-<div class="footerDrop">
+<div class="footerDrop " data-i18n="copyright" >
 @2026 port.DR.Mustafa Zalmi
 </div>
 
@@ -106,11 +112,11 @@
 
 <h1 data-i18n="why">Why</h1>
 
-<button id="langBtn">KU</button>
+<button id="langBtn">KU</button> -->
 
-<script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
+<!-- <script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script> -->
 
-<script>
+<!-- <script>
 i18next.init({
     lng: "en",
     resources: {
@@ -143,29 +149,105 @@ btn.addEventListener("click", () => {
 
     btn.textContent = lang === "en" ? "KU" : "EN";
 });
-</script> -->
+</script>  -->
 
-<!-- <p id="sucMusage" class="mesage">meseg seccesssssssss</p>
 
-<form id="conform">
-    <button type="submit">submit</button>
-</form>
 
-<script>
-const formm = document.querySelector("#conform");
-const msg = document.querySelector("#sucMusage");
 
-formm.addEventListener("submit", (event) => {
-    event.preventDefault();
 
-    msg.classList.toggle("show");
+
+
+
+<!-- <p data-i18n="hi">Hi</p> -->
+<!-- 
+<h1 data-i18n="why">Why</h1>
+
+<select id="langSelect">
+    <option value="en">English</option>
+    <option value="ku">کوردی</option>
+    <option value="ar">العربية</option>
+</select> -->
+
+
+<!-- <script>
+i18next.init({
+    lng: "en",
+
+    resources: {
+        en: {
+            translation: {
+                hi: "Hi",
+                why: "Why"
+            }
+        },
+
+        ku: {
+            translation: {
+                hi: "سڵاو",
+                why: "بۆچی"
+            }
+        },
+
+        ar: {
+            translation: {
+                hi: "مرحبا",
+                why: "لماذا"
+            }
+        }
+    }
 });
+
+const selector = document.querySelector("#langSelect");
+
+function updateLanguage(lang) {
+    i18next.changeLanguage(lang);
+
+    // Translate all elements
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+        el.textContent = i18next.t(el.dataset.i18n);
+    });
+
+    // RTL for Kurdish and Arabic
+    document.documentElement.dir =
+        (lang === "ku" || lang === "ar") ? "rtl" : "ltr";
+}
+
+// Change language from selector
+selector.addEventListener("change", () => {
+    updateLanguage(selector.value);
+});
+
+// Initial language
+updateLanguage("en");
 </script> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 </footer>
 
      <script src="../assets/javaScript/darkMode.js"></script>
+     <script src="../assets/javaScript/i18n.js"></script>
+
 
 
 
