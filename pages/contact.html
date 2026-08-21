@@ -3,41 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="../assets/css/style.css">  
-        <link rel="stylesheet" href="../assets/css/contact.css">  
-
+    <link rel="stylesheet" href="../assets/css/style.css">  
+    <link rel="stylesheet" href="../assets/css/contact.css">  
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"> 
+
+    <script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
+
 
     <title>Document</title>
 </head>
 <body>
 
 <header class="main-header">
-       
-            <h2>Dr. Mstafa Zalmi</h2>
+
+    
+            <h2 data-i18n="name">Dr. Mstafa Zalmi</h2>
                <nav class="menu">
               <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="biograpgy.html">Biography</a></li>
-                <li><a href="books.html">Books</a> </li>
+                <li><a href="../index.html" data-i18n="home">Home</a></li>
+                <li><a href="biograpgy.html" data-i18n="biography">Biography</a></li>
+                <li><a href="books.html" data-i18n="books">Books</a> </li>
                 <!-- <li>Articles</li>
                 <li>Gallaery</li> -->
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" data-i18n="contact">Contact</a></li>
               
                 
               </ul>
             </nav>
               
-              <div class="novigationRightSide">
+             <div class="novigationRightSide">
                 <!-- darck mod -->
-                 <a href="logIn.html"><button>Login</button></a>
-                 <a href="sighnUp.html"><button>Signup</button></a>
+                 <a href="logIn.html"><button data-i18n="login">Login</button></a>
+                 <a href="sighnUp.html"><button data-i18n="signup">Signup</button></a>
+                 
+                 
+
+
                 <img class="imgg" src="../assets/img/dark_mode.png" id="dark">
-                <!-- <i class="fa-solid fa-moon" id="dark"></i> -->
-                <!-- <i class="fa-solid fa-circle-half-stroke" id="dark"></i> -->
-                <!-- <i class="fa-solid fa-sun" id="sun"></i> -->
-                <!-- <i class="fa-solid fa-circle-half-stroke"></i>
-                <i class="fa-solid fa-cloud-moon"></i> -->
+                
+<select id="langSelect">
+    <option value="en">English</option>
+    <option value="ku">کوردی</option>
+    <option value="ar">العربية</option>
+</select>
+              
               </div>
        
       
@@ -47,73 +56,96 @@
          
           
           <div class="contacInquiriest">
-            <h1>General Inquiries</h1>
-            <h2>For general inquiries regarding his academic works, research, or foundation 
+            <h1 data-i18n="generalInquiries">General Inquiries</h1>
+            <h2 data-i18n="generalInquiriesText">For general inquiries regarding his academic works, research, or foundation 
                 activities, please send us a message</h2>
           </div>
 
            <div class="contactDesighnForm">
             <form>
-            <h1> Contact Inquiries </h1>
+            <h1 data-i18n="contactInquiries"> Contact Inquiries </h1>
 
-            <input type="text" placeholder="Full name">
-            <input type="email" placeholder="Email Address">
-            <input type="text" placeholder="Subject">
-            <textarea placeholder="Message"  maxlength="100"></textarea>
-            <input type="submit" value="Submit">
+            <input type="text" 
+            placeholder="Full name"  
+            data-i18n-placeholder="fullName">
+
+            <input type="email" 
+            placeholder="Email Address"
+            data-i18n-placeholder="emailAddress">
+
+            <input type="text" 
+            placeholder="Subject"
+            data-i18n-placeholder="subject">
+
+            <textarea placeholder="Message"
+             maxlength="100"
+             data-i18n-placeholder="message"></textarea>
+            <input type="submit" value="Submit" 
+             data-i18n-value="submit">
             </form>
           </div> 
         </section>
         <section>
            <div class="contactCall">
-           <h1> Contact Details</h1>
+           <h1 data-i18n="contactDetails"> Contact Details</h1>
            <ul>
             
             <!-- WhatsApp -->
 <i class="fa-brands fa-whatsapp">
-<h6>WhatsApp: 0750XXX XX XX</h6></i>
+<h6>
+  <!-- WhatsApp:  -->
+  0750 XXX XX XX</h6></i>
 
 <!-- Phone -->
 <i class="fa-solid fa-phone">
-<h6>Phon: 0750XXX XX XX</h6></i>
+<h6>
+  <!-- Phon: -->
+   0750 XXX XX XX</h6></i>
 
 <!-- Email -->
 <i class="fa-solid fa-envelope">
-<h6>Email: example@gamil.com</h6></i>
+<h6>
+  <!-- Email: -->
+   example@gamil.com</h6></i>
 
 <!-- Location -->
 <i class="fa-solid fa-location-dot">
-<h6>Location: Erbil /Kurdistan</h6></i>
+<h6>
+  <!-- Location:  -->
+  Erbil /Kurdistan</h6></i>
             </ul>
            </div>
         </section>
     </main>
 
 
-    <footer>
+  <footer>
   <div class="footer_desighn1">
     <div>
-  <h1>Follow on social media</h1>
+  <h1 data-i18n="followSocialMedia">Follow on social media</h1>
 <ul>
-    <i class="fa-brands fa-facebook"><h5 >FaceBook</h5></i>
-    <i class="fa-brands fa-youtube"><h5 >youtube</h5></i>
-    <i class="fa-brands fa-telegram"><h5 >Telegram</h5></i>
-    <i class="fa-brands fa-whatsapp"><h5>WatsApp</h5></i>
-    <i class="fa-solid fa-envelope"><h5>Email</h5></i>
+    <i class="fa-brands fa-facebook"><h5 data-i18n="faceBook">FaceBook</h5></i>
+    <i class="fa-brands fa-youtube"><h5 data-i18n="youtube">youtube</h5></i>
+    <i class="fa-brands fa-telegram"><h5 data-i18n="telegram">Telegram</h5></i>
+    <i class="fa-brands fa-whatsapp"><h5 data-i18n="watsApp">WatsApp</h5></i>
+    <i class="fa-solid fa-envelope"><h5 data-i18n="email">Email</h5></i>
 </ul>
     </div>
 <div>
-    <h2>Contact info</h2>
-    <h3>Email:<a>info@MustafaZalmi.</a></h3>
-    <h3>Location:Erbil</h3>
+    <h2 data-i18n="contactInfo"></h2>
+    <h3 data-i18n="email">Email</h3><a>info@example.com</a>
+    <h3 data-i18n="location">Location:Erbil</h3>
 </div>
 </div>
 
-<div class="footerDrop">
+<div class="footerDrop " data-i18n="copyright" >
 @2026 port.DR.Mustafa Zalmi
 </div>
+
 </footer>
 
      <script src="../assets/javaScript/darkMode.js"></script>
+    <script src="../assets/javaScript/i18n.js"></script>
+
 </body>
 </html>

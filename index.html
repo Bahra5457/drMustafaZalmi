@@ -7,38 +7,44 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"> 
     <script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
 
+
+    
     <title>Document</title>
 
-    <header class="main-header">
-       
-            <h2>Dr. Mstafa Zalmi</h2>
-         
+  <header class="main-header">
+
+    
+            <h2 data-i18n="name">Dr. Mstafa Zalmi</h2>
                <nav class="menu">
               <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="pages/biograpgy.html">Biography</a></li>
-                <li><a href="pages/books.html">Books </a></li>
+                <li><a href="index.html" data-i18n="home">Home</a></li>
+                <li><a href="pages/biograpgy.html" data-i18n="biography">Biography</a></li>
+                <li><a href="pages/books.html" data-i18n="books">Books</a> </li>
                 <!-- <li>Articles</li>
                 <li>Gallaery</li> -->
-                <li><a href="pages/contact.html">Contact</a></li>
+                <li><a href="pages/contact.html" data-i18n="contact">Contact</a></li>
               
                 
               </ul>
             </nav>
               
-              <div class="novigationRightSide">
+             <div class="novigationRightSide">
                 <!-- darck mod -->
-                 <a href="pages/logIn.html"><button>Login</button></a>
-                 <a href="pages/sighnUp.html"><button>Signup</button></a>
-                <img class="imgg" src="assets/img/dark_mode.png" id="dark">
-                <!-- <i class="fa-solid fa-moon" id="dark"></i> -->
-                <!-- <i class="fa-solid fa-circle-half-stroke" id="dark"></i> -->
-                <!-- <i class="fa-solid fa-sun" id="sun"></i> -->
-                <!-- <i class="fa-solid fa-circle-half-stroke"></i>
-                <i class="fa-solid fa-cloud-moon"></i> -->
-              </div>
+                 <a href="pages/logIn.html"><button data-i18n="login">Login</button></a>
+                 <a href="pages/sighnUp.html"><button data-i18n="signup">Signup</button></a>
+                 
+                 
 
-            
+
+                <img class="imgg" src="assets/img/dark_mode.png" id="dark">
+                
+<select id="langSelect">
+    <option value="en">English</option>
+    <option value="ku">کوردی</option>
+    <option value="ar">العربية</option>
+</select>
+              
+              </div>
        
       
     </header>
@@ -53,10 +59,10 @@
         
        <div class="textt">
 
-          <h1>Professor DR.Mustafa Zalmi</h1>
-          <h2>Pioneer in islamic jurisprudence & Law</h2>
-          <br><br>
-          <p>A distinguished scholar, legal expert, and researcher <br>dedicated to bridging Sharia and legal frameworks for contemporary thought.</p>
+          <h1 data-i18n="professorNmae">Professor DR.Mustafa Zalmi</h1>
+          <h2 data-i18n="title">Pioneer in islamic jurisprudence & Law</h2>
+  
+          <p data-i18n="description">A distinguished scholar, legal expert, and researcher <br>dedicated to bridging Sharia and legal frameworks for contemporary thought.</p>
 
        </div>
         <div>
@@ -68,7 +74,7 @@
 <section>
   <div class="top_books">
      <div></div>
-    <h1 >Prominent Works</h1>
+    <h1 data-i18n="prominentWorks">Prominent Works</h1>
      <div></div>
 </div>
 
@@ -78,25 +84,25 @@
 
  <div class="box">
           <img src="assets/img/book4.jpg">
-        <h3>My Life Journey — Volume One</h3>
-           <a href="assets/pdf/myLifeJourneyVolumeOne.pdf" target="_blank">Read PDF</a>
+        <h3 data-i18n="volumeOne">My Life Journey — Volume One</h3>
+           <a href="assets/pdf/myLifeJourneyVolumeOne.pdf" target="_blank" data-i18n="readPdf">Read PDF</a>
     </div>
 
     <div class="box">
           <img src="assets/img/book4.jpg">
-        <h3>My Life Journey — Volume Two</h3>
-           <a href="assets/pdf/myLifeJourneyVolumeTwo.pdf" target="_blank">Read PDF</a>
+        <h3 data-i18n="volumetow">My Life Journey — Volume Two</h3>
+           <a href="assets/pdf/myLifeJourneyVolumeTwo.pdf" target="_blank" data-i18n="readPdf">Read PDF</a>
     </div>
          <div class="box">
           <img src="assets/img/book5.PNG">
-        <h3>Quran Research</h3>
-           <a href="assets/pdf/quranResearch.pdf" target="_blank">Read PDF</a>
+        <h3 data-i18n="quranResearch">Quran Research</h3>
+           <a href="assets/pdf/quranResearch.pdf" target="_blank" data-i18n="readPdf">Read PDF</a>
     </div>
 
          <div class="box">
           <img src="assets/img/book6.PNG">
-        <h3>Legal Research</h3>
-           <a href="assets/pdf/legalResearch.pdf" target="_blank">Read PDF</a>
+        <h3 data-i18n="legalResearch">Legal Research</h3>
+           <a href="assets/pdf/legalResearch.pdf" target="_blank" data-i18n="readPdf">Read PDF</a>
     </div>
 
 
@@ -109,7 +115,34 @@
 </main>
 
 
-<footer>
+
+
+    <footer>
+  <div class="footer_desighn1">
+    <div>
+  <h1 data-i18n="followSocialMedia">Follow on social media</h1>
+<ul>
+    <i class="fa-brands fa-facebook"><h5 data-i18n="faceBook">FaceBook</h5></i>
+    <i class="fa-brands fa-youtube"><h5 data-i18n="youtube">youtube</h5></i>
+    <i class="fa-brands fa-telegram"><h5 data-i18n="telegram">Telegram</h5></i>
+    <i class="fa-brands fa-whatsapp"><h5 data-i18n="watsApp">WatsApp</h5></i>
+    <i class="fa-solid fa-envelope"><h5 data-i18n="email">Email</h5></i>
+</ul>
+    </div>
+<div>
+    <h2 data-i18n="contactInfo"></h2>
+    <h3 data-i18n="email">Email</h3><a>info@example.com</a>
+    <h3 data-i18n="location">Location:Erbil</h3>
+</div>
+</div>
+
+<div class="footerDrop " data-i18n="copyright" >
+@2026 port.DR.Mustafa Zalmi
+</div>
+
+</footer>
+
+<!-- <footer>
   <div class="footer_desighn1">
     <div>
   <h1>Follow on social media</h1>
@@ -131,7 +164,7 @@
 <div class="footerDrop">
 @2026 port.DR.Mustafa Zalmi
 </div>
-</footer>
+</footer> -->
 
     <script src="assets/javaScript/darkMode.js"></script>
     <script src="../assets/javaScript/i18n.js"></script>
@@ -144,37 +177,3 @@
 
 
 
-<!-- <script>
-  const translat={
-  ku:{
-    home:"kurde",
-    search:"garan"
-  },
-    en:{
-    home:"home",
-    search:"serch"
-  }
-}
-
-let curentLanguage = "ku";
-const languageToggle=document.getElementById("go");
-languageToggle.addEventListener("click", function(){
-  if(curentLanguage==="ku"){
-  curentLanguage="en";
-}
-else
-{
-  curentLanguage=ku;
-}
-
-
-
-});
-</script> -->
-<!-- <script>
-  const toggleDrakMode = document.querySelector("#dark");
-  const pageBody = document.querySelector("body");
-  toggleDrakMode.addEventListener("click", () => {
-    pageBody.classList.toggle("dark-mode");
-});
-</script> -->

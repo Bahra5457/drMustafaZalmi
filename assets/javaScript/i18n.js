@@ -14,10 +14,11 @@ i18next.init({
             books:"Books",
             contact:"Contact",
             login:"Login",
-            signup:"Signup",
+            signup:"Sign Up",
 
 
             //footer
+            followSocialMedia: "Follow on social media",
             faceBook:"FaceBook",
             youtube:"youtube",
             telegram:"Telegram",
@@ -28,6 +29,43 @@ i18next.init({
             location:"Location: Erbil",
             copyright:"©2026 Port. Dr. Mustafa Zalmi",
 
+            //home page
+            professorNmae:"Professor DR.Mustafa Zalmi",
+            title: "Pioneer in Islamic Jurisprudence & Law",
+            description: "A distinguished scholar, legal expert, and researcher dedicated to bridging Sharia and legal frameworks for contemporary thought.",
+
+             prominentWorks: "Prominent Works",
+            //books
+            volumeOne: "My Life Journey — Volume One",
+            volumetow: "My Life Journey — Volume two",
+            quranResearch: "Quran Research",
+            legalResearch: "Legal Research",
+            philosophyOfSharia: "Philosophy of Sharia",
+            socialResearch: "Social Research",
+            readPdf: "Read PDF",
+
+            // contact 
+            generalInquiries: "General Inquiries",
+            generalInquiriesText: "For general inquiries regarding his academic works, research, or foundation activities, please send us a message.",
+            contactInquiries: "Contact Inquiries",
+
+            fullName: "Full Name",
+            emailAddress: "Email Address",
+            subject: "Subject",
+            message: "Message",
+            submit: "Submit",
+
+            contactDetails: "Contact Details",
+            
+            //login 
+            password: "Password",
+            rememberMe: "Remember me",
+            forgotPassword: "Forgot Password?",
+            or: "or",
+
+            //sign up
+            confirmPassword: "Confirm Password",
+            alreadyHaveAccount: "Already have an account? ",
             }
         },
 
@@ -40,11 +78,12 @@ i18next.init({
             biography:"ژیاننامە",
             books:"کتێبەکان",
             contact:"پەیوەندی",
-            login:"چوونەژوورەوە",
+            login:"چوونە ژوورەوە",
             signup:"خۆتۆمارکردن",
 
 
             //footer
+            followSocialMedia: "فۆڵۆمان بکە لەسەر تۆڕە کۆمەڵایەتییەکان  ",
             faceBook:"فەیسبووک",
             youtube:"یوتیوب",
             telegram:"تەلەگرام",
@@ -55,6 +94,43 @@ i18next.init({
             location:"شوێن: هەولێر",
             copyright:"©2026 پۆرت. د. مستەفا زەلمی",
 
+            //home page
+            professorNmae:"پڕۆفیسۆر د. مستەفا زەڵمی",
+            title: "پێشەنگ لە فقهی ئیسلامی و یاسا",
+            description: "زانایەکی بەرچاو، شارەزایەکی یاسایی و توێژەرێکی بە توانا، کە خۆی تەرخان کردووە بۆ پەیوەندیکردنی شەریعەت و چوارچێوە یاساییەکان لەگەڵ بیرکردنەوەی هاوچەرخ.",
+            
+            prominentWorks: "بەرهەمە دیارەکان",
+            //books
+            volumeOne: "کاروانی ژیانم — بەرگی یەکەم",
+            volumetow: "کاروانی ژیانم — بەرگی دووەم",
+            quranResearch: "توێژینەوەی قورئان",
+            legalResearch: "توێژینەوەی یاسایی",
+            philosophyOfSharia: "فەلسەفەی شەریعەت",
+            socialResearch: "توێژینەوەی کۆمەڵایەتی",
+            readPdf: "خوێندنەوەی PDF",
+
+            // contact 
+            generalInquiries: "پرسیارە گشتییەکان",
+            generalInquiriesText: "بۆ پرسیارە گشتییەکان سەبارەت بە کارە ئەکادیمییەکان، توێژینەوەکان، یان چالاکییەکانی دامەزراوەکەی، تکایە پەیامێکمان بۆ بنێرە.",
+            contactInquiries: "پرسیارەکانی پەیوەندی",
+
+            fullName: "ناوی تەواو",
+            emailAddress: "ناونیشانی ئیمەیڵ",
+            subject: "بابەت",
+            message: "پەیام",
+            submit: "ناردن",
+
+            contactDetails: "وردەکارییەکانی پەیوەندی",
+
+            //login 
+            password: "وشەی نهێنی",
+            rememberMe: "لەبیرم مەکە",
+            forgotPassword: "وشەی نهێنیت لەبیر کردووە؟",
+            or: "یان",
+
+            //sign up
+            confirmPassword: "وشەی نهێنی پشتڕاست بکەرەوە",
+            alreadyHaveAccount: "هەژمارت هەیە؟",
             }
         },
 
@@ -72,6 +148,7 @@ i18next.init({
             signup:"إنشاء حساب",
 
             //footer
+            followSocialMedia: "تابعنا على وسائل التواصل الاجتماعي",
             faceBook:"فيسبوك",
             youtube:"يوتيوب",
             telegram:"تيليجرام",
@@ -81,7 +158,45 @@ i18next.init({
             contactInfo:"معلومات الاتصال",
             location:"الموقع: أربيل",
             copyright:"©2026 بورت. د. مصطفى زلمي",
-            }
+
+            //home page
+            professorNmae:"الأستاذ الدكتور مصطفى الزلمي",
+            title: "رائد في الفقه الإسلامي والقانون",
+            description: "عالم بارز وخبير قانوني وباحث متميز، كرّس جهوده للجمع بين الشريعة والأطر القانونية من أجل الفكر المعاصر.",
+
+            prominentWorks: "أبرز المؤلفات",
+            //books
+            volumeOne: "رحلة حياتي — المجلد الأول",
+            volumetow: "رحلة حياتي — المجلد الثاني",
+            quranResearch: "البحث القرآني",
+            legalResearch: "البحث القانوني",
+            philosophyOfSharia: "فلسفة الشريعة",
+            socialResearch: "البحث الاجتماعي",
+            readPdf: "قراءة PDF",
+
+            // contact 
+            generalInquiries: "الاستفسارات العامة",
+            generalInquiriesText: "للاستفسارات العامة المتعلقة بأعماله الأكاديمية أو أبحاثه أو أنشطة مؤسسته، يرجى إرسال رسالة إلينا.",
+            contactInquiries: "استفسارات التواصل",    
+
+            fullName: "الاسم الكامل",
+            emailAddress: "عنوان البريد الإلكتروني",
+            subject: "الموضوع",
+            message: "الرسالة",
+            submit: "إرسال",
+
+            contactDetails: "تفاصيل الاتصال",
+
+            //log in
+            password: "كلمة المرور",
+            rememberMe: "تذكرني",
+            forgotPassword: "هل نسيت كلمة المرور؟",
+            or: "أو",
+            
+            //sign up
+            confirmPassword: "تأكيد كلمة المرور",
+            alreadyHaveAccount: " هل لديك حساب بالفعل؟",
+        }
         }
     }
 });
@@ -96,6 +211,17 @@ function updateLanguage(lang) {
         el.textContent = i18next.t(el.dataset.i18n);
     });
 
+
+    // placeholder
+    document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+        el.placeholder = i18next.t(el.dataset.i18nPlaceholder);
+    });
+
+     // Input value
+    document.querySelectorAll("[data-i18n-value]").forEach(el => {
+        el.value = i18next.t(el.dataset.i18nValue);
+    });
+
     // RTL for Kurdish and Arabic
     document.documentElement.dir =
         (lang === "ku" || lang === "ar") ? "rtl" : "ltr";
@@ -108,3 +234,7 @@ selector.addEventListener("change", () => {
 
 // Initial language
 updateLanguage("en");
+
+
+
+

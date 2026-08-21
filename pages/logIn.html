@@ -55,18 +55,23 @@
             <form>
                 
                 <i class="fa-solid fa-user"></i>
-                <h1>log in</h1>
-                <input type="text" placeholder="Email">
-                <input type="password" placeholder="Password">
+                <h1 data-i18n="login">log in</h1>
+
+                <input type="text" 
+                placeholder="Email" 
+                data-i18n-placeholder="email">
+
+                <input type="password" placeholder="Password"
+                data-i18n-placeholder="password">
                 
                 <div class="boxLoginPart2">
-                <label>                
-                    <input type="checkbox" >Remember me</label>
-                <a href="#">Forgot Password?</a>
+                               
+                   <label> <input type="checkbox"  > <label data-i18n="rememberMe"> Remember me</label></label>
+                <a href="#" class="linkStyle" data-i18n="forgotPassword">Forgot Password?</a>
                 </div>
-                <input type="submit" value="login">
+                <input type="submit" value="login" data-i18n-value="login">
 
-                <label>or <a href="sighnUp.html">SignUp</a></label>
+                <label ><label data-i18n="or">or</label>  <a class="linkStyle" href="sighnUp.html" data-i18n="signup">SignUp</a></label>
             </form>
             </div>
         </section>
@@ -76,7 +81,7 @@
     <footer>
   <div class="footer_desighn1">
     <div>
-  <h1>Follow on social media</h1>
+  <h1 data-i18n="followSocialMedia">Follow on social media</h1>
 <ul>
     <i class="fa-brands fa-facebook"><h5 data-i18n="faceBook">FaceBook</h5></i>
     <i class="fa-brands fa-youtube"><h5 data-i18n="youtube">youtube</h5></i>

@@ -70,14 +70,18 @@ body.dark-mode .novigationRightSide img{
 
 .section1{
     background-color: whitesmoke;
-    padding: 1% 20%;
+    padding: 1% 10%;
     display: flex;
     justify-content: space-between;
 
 
 }
 .section1 img{
- width: 120%;   
+
+ display: block;
+    width: 500px;
+    height: auto;
+    max-width: 500px;
 
 }
 

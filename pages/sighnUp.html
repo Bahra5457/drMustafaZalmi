@@ -3,25 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="../assets/css/style.css"> 
-         <link rel="stylesheet" href="../assets/css/logIn.css">   
+    <link rel="stylesheet" href="../assets/css/style.css"> 
+    <link rel="stylesheet" href="../assets/css/logIn.css">   
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"> 
+
+    <script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
 
     <title>Document</title>
 </head>
 <body>
 
 <header class="main-header">
-       
-            <h2>Dr. Mstafa Zalmi</h2>
+
+    
+            <h2 data-i18n="name">Dr. Mstafa Zalmi</h2>
                <nav class="menu">
               <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="biograpgy.html">Biography</a></li>
-                <li><a href="books.html">Books</a> </li>
+                <li><a href="../index.html" data-i18n="home">Home</a></li>
+                <li><a href="biograpgy.html" data-i18n="biography">Biography</a></li>
+                <li><a href="books.html" data-i18n="books">Books</a> </li>
                 <!-- <li>Articles</li>
                 <li>Gallaery</li> -->
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" data-i18n="contact">Contact</a></li>
               
                 
               </ul>
@@ -29,16 +32,20 @@
               
              <div class="novigationRightSide">
                 <!-- darck mod -->
-                 <a href="logIn.html"><button>Login</button></a>
-                 <a href="sighnUp.html"><button>Signup</button></a>
+                 <a href="logIn.html"><button data-i18n="login">Login</button></a>
+                 <a href="sighnUp.html"><button data-i18n="signup">Signup</button></a>
+                 
+                 
+
 
                 <img class="imgg" src="../assets/img/dark_mode.png" id="dark">
-                <!-- <i class="fa-solid fa-moon" id="dark"></i> -->
-                <!-- <i class="fa-solid fa-circle-half-stroke" id="dark"></i> -->
-
-                <!-- <i class="fa-solid fa-sun" id="sun"></i> -->
-                <!-- <i class="fa-solid fa-circle-half-stroke"></i>
-                <i class="fa-solid fa-cloud-moon"></i> -->
+                
+<select id="langSelect">
+    <option value="en">English</option>
+    <option value="ku">کوردی</option>
+    <option value="ar">العربية</option>
+</select>
+              
               </div>
        
       
@@ -48,19 +55,26 @@
             <div class="boxLogin">
             <form>
                 
-                <i class="fa-solid fa-user"></i>
-                <h1>log in</h1>
-                <input type="text" placeholder="Full Name">
-                <input type="text" placeholder="Email">
-                <input type="password" placeholder="Password">
-                <input type="password" placeholder="Confirm Password">
                 
+                <i class="fas fa-user-plus"></i> 
+                <h1 data-i18n="signup">sighn Up</h1>
+                <input type="text" placeholder="Full Name"
+                data-i18n-placeholder="fullName">
+                <input type="text" placeholder="Email"
+                data-i18n-placeholder="email">
+                <input type="password" placeholder="Password"
+                data-i18n-placeholder="password">
+
+                <input type="password" placeholder="Confirm Password"
+                data-i18n-placeholder="confirmPassword">
+
                 <div class="boxLoginPart2">
                
                 </div>
-                <input type="submit" value="sign Up">
+                <input type="submit" value="sign Up"
+                data-i18n-value="signup">
 
-                <label>Already have an account?<a href="logIn.html">LogIn</a></label>
+                <label><label data-i18n="alreadyHaveAccount">have an account? </label>&nbsp&nbsp&nbsp<a href="logIn.html" class="linkStyle" data-i18n="login"> LogIn</a></label>
 
             </form>
             </div>
@@ -68,30 +82,33 @@
     </main>
 
 
-    <footer>
+  <footer>
   <div class="footer_desighn1">
     <div>
-  <h1>Follow on social media</h1>
+  <h1 data-i18n="followSocialMedia">Follow on social media</h1>
 <ul>
-    <i class="fa-brands fa-facebook"><h5 >FaceBook</h5></i>
-    <i class="fa-brands fa-youtube"><h5 >youtube</h5></i>
-    <i class="fa-brands fa-telegram"><h5 >Telegram</h5></i>
-    <i class="fa-brands fa-whatsapp"><h5>WatsApp</h5></i>
-    <i class="fa-solid fa-envelope"><h5>Email</h5></i>
+    <i class="fa-brands fa-facebook"><h5 data-i18n="faceBook">FaceBook</h5></i>
+    <i class="fa-brands fa-youtube"><h5 data-i18n="youtube">youtube</h5></i>
+    <i class="fa-brands fa-telegram"><h5 data-i18n="telegram">Telegram</h5></i>
+    <i class="fa-brands fa-whatsapp"><h5 data-i18n="watsApp">WatsApp</h5></i>
+    <i class="fa-solid fa-envelope"><h5 data-i18n="email">Email</h5></i>
 </ul>
     </div>
 <div>
-    <h2>Contact info</h2>
-    <h3>Email:<a>info@MustafaZalmi.</a></h3>
-    <h3>Location:Erbil</h3>
+    <h2 data-i18n="contactInfo"></h2>
+    <h3 data-i18n="email">Email</h3><a>info@example.com</a>
+    <h3 data-i18n="location">Location:Erbil</h3>
 </div>
 </div>
 
-<div class="footerDrop">
+<div class="footerDrop " data-i18n="copyright" >
 @2026 port.DR.Mustafa Zalmi
 </div>
+
 </footer>
 
-     <script src="../assets/javaScript/darkMode.js"></script>
+<script src="../assets/javaScript/darkMode.js"></script>
+<script src="../assets/javaScript/i18n.js"></script>
+
 </body>
 </html>
