@@ -3,54 +3,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="../assets/css/style.css">  
-        <link rel="stylesheet" href="../assets/css/biography.css">  
+    <link rel="stylesheet" href="../assets/css/style.css">  
+    <link rel="stylesheet" href="../assets/css/biography.css">  
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"> 
+
+    <script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
 
     <title>Document</title>
 </head>
 <body>
 
 <header class="main-header">
-       
-            <h2>Dr. Mstafa Zalmi</h2>
+
+    
+            <h2 data-i18n="name">Dr. Mstafa Zalmi</h2>
                <nav class="menu">
               <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="biograpgy.html">Biography</a></li>
-                <li><a href="books.html">Books</a> </li>
+                <li><a href="../index.html" data-i18n="home">Home</a></li>
+                <li><a href="biograpgy.html" data-i18n="biography">Biography</a></li>
+                <li><a href="books.html" data-i18n="books">Books</a> </li>
                 <!-- <li>Articles</li>
                 <li>Gallaery</li> -->
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" data-i18n="contact">Contact</a></li>
               
                 
               </ul>
             </nav>
               
-              <div class="novigationRightSide">
+             <div class="novigationRightSide">
                 <!-- darck mod -->
-                 <a href="logIn.html"><button>Login</button></a>
-                 <a href="sighnUp.html"><button>Signup</button></a>
+                 <a href="logIn.html"><button data-i18n="login">Login</button></a>
+                 <a href="sighnUp.html"><button data-i18n="signup">Signup</button></a>
+                 
+                 
+
+
                 <img class="imgg" src="../assets/img/dark_mode.png" id="dark">
-                <!-- <i class="fa-solid fa-moon" id="dark"></i> -->
-                <!-- <i class="fa-solid fa-circle-half-stroke" id="dark"></i> -->
-                <!-- <i class="fa-solid fa-sun" id="sun"></i> -->
-                <!-- <i class="fa-solid fa-circle-half-stroke"></i>
-                <i class="fa-solid fa-cloud-moon"></i> -->
+                
+<select id="langSelect">
+    <option value="en">English</option>
+    <option value="ku">کوردی</option>
+    <option value="ar">العربية</option>
+</select>
+              
               </div>
        
       
     </header>
     <main>
         <section class="biograpgyStyle">
-             <h1>Biography </h1>
+             <h1 data-i18n="biography">Biography </h1>
             
              <img src="../assets/img/big1.jpg">  
 
              <div class="biograpgyBox">
                
-                <h2>1. Birth and Early Life (1924 - 1934)</h2>
-                <p>Professor Dr. Mustafa Ibrahim Mohamed Amin, known as Mustafa Zalmi, 
+                <h2 data-i18n="birthAndEarlyLife">1. Birth and Early Life (1924 - 1934)</h2>
+                <p data-i18n="birthEarlyLifeDescription">Professor Dr. Mustafa Ibrahim Mohamed Amin, known as Mustafa Zalmi, 
                 was born on July 1, 1924. He was born in a beautiful village called 
                 "Zalm" in the Hawraman region of Kurdistan (now in Halabja). His family had moved 
                 to this village from Iran about 200 years before he was born. He spent his childhood 
@@ -58,26 +67,29 @@
             </div>
 <div id="moreBiography" class="hidden">
             <div class="biograpgyBox">
-                <h2>2. Religious Education in Hujras (1934 - 1946)</h2>
-                <p>In 1934, when he was 10 years old, he decided to study Islamic religion. He 
+                <h2 data-i18n="religiousEducationTitle">2. Religious Education in Hujras (1934 - 1946)</h2>
+                <p data-i18n="religiousEducationDescription">In 1934, when he was 10 years old, he decided to study Islamic religion. He 
                     wrote in his diary that he loved the traditional clothes of religious 
-                    students (Faqes) and wanted to be like them.
-                    <ul><li><b>
-                    His Journey:</b> For 12 years, he walked from village to village to study.
-                     He studied in many traditional religious schools (Hujras) in both Iraqi and 
-                     Iranian parts of Kurdistan.
+                    students (Faqes) and wanted to be like them.</p>
+                    <ul><li>
+                    <b data-i18n="hisJourney">His Journey:</b> 
+                    <p data-i18n="hisJourneyDescription">For 12 years, he walked from village to village to study.
+                     He studied in many traditional religious schools (Hujras) in both Iraqi 
+                     and Iranian parts of Kurdistan.</p>
                     </li>
-                    <li><b>Subjects:</b> He studied Arabic grammar, logic, philosophy, math, astronomy, 
-                    and Islamic rules from famous teachers.</li>
+                    <li><b data-i18n="subjects">Subjects:</b>
+                    <p data-i18n="subjectsDescription"> He studied Arabic grammar, logic, philosophy, math, astronomy, 
+                    and Islamic rules from famous teachers.</p></li>
                     
-                   <li><b> Graduation:</b> In March 1946, he finished
+                   <li><b data-i18n="graduation"> Graduation:</b> 
+                    <p data-i18n="graduationDescription"> In March 1946, he finished
                      his religious education at the school of "Melay Gewre" in Koya and received 
-                     his official license to be an Islamic scholar</li></ul></p>
+                     his official license to be an Islamic scholar</p></li></ul></p>
             </div>
 
             <div class="biograpgyBox">
-                <h2>3. Military Service and Formal Schools (1946 - 1965)</h2>
-                <p>In 1946, he got an official religious certificate from the government. Later, 
+                <h2 data-i18n="militaryServiceTitle">3. Military Service and Formal Schools (1946 - 1965)</h2>
+                <p data-i18n="militaryServiceDescription">In 1946, he got an official religious certificate from the government. Later, 
                     in 1953, he joined the Iraqi army and worked as a legal expert in military courts. 
                     Even though he was older, he wanted to study modern school subjects. He finished high 
                     school exams externally in 1959. Then, he went to college and got a Bachelor’s degree 
@@ -85,31 +97,42 @@
             </div>
 
             <div class="biograpgyBox">
-                <h2>4. Higher Education: Masters and PhDs (1965 - 2005)</h2>
-                <p>Dr. Zalmi loved learning and never stopped studying. He went to top universities in 
-                    Iraq and Egypt to get these higher degrees:
+                <h2 data-i18n="higherEducationTitle">4. Higher Education: Masters and PhDs (1965 - 2005)</h2>
+                <p data-i18n="higherEducationDescription">Dr. Zalmi loved learning and never stopped studying. He went to top universities in 
+                    Iraq and Egypt to get these higher degrees:</p>
                     
-                    <ul><li><b>First Master’s Degree (1969):</b> In Islamic Sharia from Baghdad University.</li>
-                    <li><b> Second Master’s Degree (1971):</b> In Comparative Islamic Law from Al-Azhar University in Egypt.</li>
-                   <li><b> Third Master’s Degree (1973):</b> In Modern Law from Cairo University in Egypt.</li>
-                    <li><b>First PhD (1975):</b> In Comparative Law from Al-Azhar University </li>
-                    with high honors.
-                    <li><b>Second PhD (2005):</b> In modern Law from Baghdad University when he was 81years old!</li></ul></p>
+                    <ul><li><b data-i18n="firstMastersDegree">First Master’s Degree (1969):</b> 
+                    <p data-i18n="firstMastersDegreeDescription"> In Islamic Sharia from Baghdad University.</p></li>
+                    
+                    <li><b data-i18n="secondMastersDegree"> Second Master’s Degree (1971):</b> 
+                    <p data-i18n="secondMastersDegreeDescription">In Comparative Islamic Law from Al-Azhar University in Egypt.</p></li>
+
+                   <li><b data-i18n="thirdMastersDegree"> Third Master’s Degree (1973):</b> 
+                    <p data-i18n="thirdMastersDegreeDescription">In Modern Law from Cairo University in Egypt.</p></li>
+                    
+                    <li><b data-i18n="firstPhd">First PhD (1975):</b> 
+                        <p data-i18n="firstPhdDescription">In Comparative Law from Al-Azhar University with high honors.</p></li>
+
+                    <li><b data-i18n="secondPhd">Second PhD (2005):</b> 
+                        <p data-i18n="secondPhdDescription">In modern Law from Baghdad University when he was 81years old!</p></li></ul>
             </div>
 
             <div class="biograpgyBox">
-                <h2>5. Teaching and Political Advisory (1975 - 2016)</h2>
-                <p>For over 30 years, he worked as a professor of law. He taught at Baghdad University, 
+                <h2 data-i18n="teachingPoliticalAdvisoryTitle">5. Teaching and Political Advisory (1975 - 2016)</h2>
+                <p><p data-i18n="teachingPoliticalAdvisoryDescription">For over 30 years, he worked as a professor of law. He taught at Baghdad University, 
                     Saddam University, and later at universities in Kurdistan (Salahaddin, Koya, Cihan).
-                     He taught thousands of law students and judges.
+                     He taught thousands of law students and judges.</p>
                      <ul>
-                     <li><b>Political Role:</b> In 1982, Mam Jalal (the founder of the PUK party) sent him a 
-                        letter asking for his advice on political andlegal matters.</li>
-                      <li><b>Government Advisor:</b> In 2007, he became the senior legal and Sharia consultant
-                       for the Kurdistan Region Presidency.</li></ul></p>
+                     <li><b data-i18n="politicalRole">Political Role:</b>
+                        <p data-i18n="politicalRoleDescription"> In 1982, Mam Jalal (the founder of the PUK party) sent him a 
+                        letter asking for his advice on political andlegal matters.</p></li>
+                      <li><b data-i18n="governmentAdvisor">Government Advisor:</b> 
+                        <p data-i18n="governmentAdvisorDescription">In 2007, he became the senior legal and Sharia consultant
+                       for the Kurdistan Region Presidency.</p></li></ul></p>
             </div>
-            <div class="biograpgyBox">6. Modern Thinking and Death
-            <p>Dr. Zalmi was a modern thinker. He believed that Islamic laws should change over time 
+            <div class="biograpgyBox">
+                <h2 data-i18n="modernThinkingDeathTitle"> 6. Modern Thinking and Death</h2>
+            <p data-i18n="modernThinkingDeathDescription">Dr. Zalmi was a modern thinker. He believed that Islamic laws should change over time 
                 to protect human rights and help society grow. He fought for women's rights, stood 
                 against forced divorce, and wrote books explaining that some harsh punishments are 
                 not in the Quran.
@@ -119,7 +142,7 @@
                  that are still studied in universities today.</p>
                  </div>
     </div>
-    <button id="readMoreBtn">Read More</button>
+    <button id="readMoreBtn" data-i18n="readMore">Read More</button>
 
 
 
@@ -153,7 +176,8 @@
 </footer>
 
      <script src="../assets/javaScript/darkMode.js"></script>
-          <script src="../assets/javaScript/readMoreBiography.js"></script>
+    <script src="../assets/javaScript/readMoreBiography.js"></script>
+    <script src="../assets/javaScript/i18n.js"></script>
 
 </body>
 </html>
