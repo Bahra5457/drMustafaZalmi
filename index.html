@@ -18,7 +18,7 @@
                <nav class="menu">
               <ul>
                 <li><a href="index.html" data-i18n="home">Home</a></li>
-                <li><a href="pages/biograpgy.html" data-i18n="biography">Biography</a></li>
+                <li><a href="pages/biograpgy.html" data-i18n="biographyHeader">Biography</a></li>
                 <li><a href="pages/books.html" data-i18n="books">Books</a> </li>
                 <!-- <li>Articles</li>
                 <li>Gallaery</li> -->
@@ -66,7 +66,7 @@
 
        </div>
         <div>
-        <img src="assets/img/img1-removebg-preview.png">
+        <img src="assets/img/imgHom.png" id="homeImage">
         </div>
       </div>
     </section>
@@ -83,7 +83,7 @@
       
 
  <div class="box">
-          <img src="assets/img/book4.jpg">
+          <img src="assets/img/book7.PNG">
         <h3 data-i18n="volumeOne">My Life Journey — Volume One</h3>
            <a href="assets/pdf/myLifeJourneyVolumeOne.pdf" target="_blank" data-i18n="readPdf">Read PDF</a>
     </div>
@@ -141,6 +141,26 @@
 </div>
 
 </footer>
+
+
+ <!-- <script>
+const homeImage = document.querySelector("#homeImage");
+const langSelect = document.querySelector("#langSelect");
+
+langSelect.addEventListener("change", () => {
+    const selectedLang = langSelect.value;
+
+    if (selectedLang === "ku" || selectedLang === "ar") {
+        homeImage.src = "assets/img/imgHom1.png";
+    } else {
+        homeImage.src = "assets/img/imgHom.png";
+    }
+});
+
+
+</script>  -->
+
+
 
 <!-- <footer>
   <div class="footer_desighn1">

@@ -21,7 +21,7 @@
                <nav class="menu">
               <ul>
                 <li><a href="../index.html" data-i18n="home">Home</a></li>
-                <li><a href="biograpgy.html" data-i18n="biography">Biography</a></li>
+                <li><a href="biograpgy.html" data-i18n="biographyHeader">Biography</a></li>
                 <li><a href="books.html" data-i18n="books">Books</a> </li>
                 <!-- <li>Articles</li>
                 <li>Gallaery</li> -->
@@ -66,25 +66,28 @@
             <h1 data-i18n="contactInquiries"> Contact Inquiries </h1>
 
             <input type="text" 
-            placeholder="Full name"  
+            placeholder="Full name" id="fullNameId"
             data-i18n-placeholder="fullName">
 
-            <input type="email" 
+            <input type="email" id="emailId"
             placeholder="Email Address"
             data-i18n-placeholder="emailAddress">
 
-            <input type="text" 
+            <input type="text" id="subjectId"
             placeholder="Subject"
             data-i18n-placeholder="subject">
 
-            <textarea placeholder="Message"
+            <textarea placeholder="Message" id="messageId"
              maxlength="100"
              data-i18n-placeholder="message"></textarea>
-            <input type="submit" value="Submit" 
-             data-i18n-value="submit">
+            <input type="submit" value="Submit"  id="submitContact"
+            data-i18n-value="submit">
+            <p id="secssErrorContactTxt"></p>
+
             </form>
           </div> 
         </section>
+        
         <section>
            <div class="contactCall">
            <h1 data-i18n="contactDetails"> Contact Details</h1>
@@ -144,7 +147,9 @@
 
 </footer>
 
-     <script src="../assets/javaScript/darkMode.js"></script>
+
+    <script src="../assets/javaScript/darkMode.js"></script>
+    <script src="../assets/javaScript/contactTost.js"></script>
     <script src="../assets/javaScript/i18n.js"></script>
 
 </body>

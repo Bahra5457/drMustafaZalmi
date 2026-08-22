@@ -10,7 +10,7 @@ i18next.init({
             //header
             name:"Dr. Mstafa Zalmi",
             home:"Home",
-            biography:"Biography",
+            biographyHeader:"Biography",
             books:"Books",
             contact:"Contact",
             login:"Login",
@@ -128,7 +128,7 @@ i18next.init({
             translation: {
             name:"د. مستەفا زەلمی",
             home:"سەرەکی",
-            biography:"ژیاننامە",
+            biographyHeader:"ژیاننامە",
             books:"کتێبەکان",
             contact:"پەیوەندی",
             login:"چوونە ژوورەوە",
@@ -245,9 +245,10 @@ i18next.init({
              //header
            
             translation: {
+                //header
             name:"د. مصطفى زلمي",
             home:"الرئيسية",
-            biography:"السيرة",
+            biographyHeader:"السيرة",
             books:"الكتب",
             contact:"تواصل",
             login:"تسجيل الدخول",

@@ -6,6 +6,8 @@ body{
 a{
      text-decoration: none;
 }
+
+/* header */
 .main-header{
  background-color:white;
     display: flex;
@@ -68,6 +70,8 @@ body.dark-mode .novigationRightSide img{
        content: url("../img/light_mode.png");
 }
 
+
+/* home page */
 .section1{
     background-color: whitesmoke;
     padding: 1% 10%;
@@ -82,6 +86,7 @@ body.dark-mode .novigationRightSide img{
     width: 500px;
     height: auto;
     max-width: 500px;
+    
 
 }
 
