@@ -116,7 +116,7 @@ i18next.init({
             modernThinkingDeathTitle: "Modern Thinking and Death",
             modernThinkingDeathDescription: "Dr. Zalmi was a modern thinker. He believed that Islamic laws should change over time to protect human rights and help society grow. He fought for women's rights, stood against forced divorce, and wrote books explaining that some harsh punishments are not mentioned in the Quran. After a long life of writing and teaching, he became ill and passed away on June 4, 2016, in Erbil at the age of 92. He left behind more than 60 books that are still studied in universities today.",
 
-            //
+            //   
             readMore: "Read More",
             readLess: "Read Less",
         }
@@ -397,10 +397,10 @@ selector.addEventListener("change", () => {
 
     const lang = selector.value;
 
-    // زمانی هەڵبژێردراو پاشەکەوت بکە
+    // زمانی هەڵبژێردراو سەیڤ بکە بکە
     localStorage.setItem("language", lang);
 
-    // زمانی نوێ جێبەجێ بکە
+    // لە زمانی نوێ جێبەجێ دەکرێ
     updateLanguage(lang);
 });
 
